@@ -59,7 +59,15 @@
       "Bash(python -m py_compile src/mudtool/validation/structural_validator.py src/mudtool/config/settings.py src/mudtool/ai/cloud_backend.py src/mudtool/ai/activity_pipeline_stages.py src/mudtool/ai/mud_activity_context.py src/mudtool/generator/mermaid_exporter.py src/mudtool/api/routes.py)",
       "Bash(python -m pytest tests/test_activity_pipeline.py::TestMermaidExporterActivity::test_c_logical_operators_sanitized tests/unit/test_api_routes.py::TestMudSpecRoutes::test_mud_spec_stream_emits_section7_normalization_metadata -v)",
       "Bash(python -m pytest tests/test_activity_pipeline.py::TestMermaidExporterActivity::test_c_logical_operators_sanitized \"tests/unit/test_api_routes.py::TestMudSpecRoutes::test_mud_spec_stream_emits_section7_normalization_metadata\" -v)",
-      "Bash(Get-ChildItem \"C:\\\\Users\\\\afeef\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--AI-Learnigns-moduleunitdesign\\\\16c54a2c-4082-4d8b-a88d-a100f6ca83f0\\\\tasks\\\\\" -Force)"
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\afeef\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--AI-Learnigns-moduleunitdesign\\\\16c54a2c-4082-4d8b-a88d-a100f6ca83f0\\\\tasks\\\\\" -Force)",
+      "Bash(grep -r \"few_shot_example\" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\" --include=\"*.py\")",
+      "Bash(grep -n \"few_shot\" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\\\\\\\\src\\\\\\\\mudtool\\\\\\\\ai\\\\\\\\mud_pipeline_stages.py\")",
+      "Bash(grep -n \"detect_pure_prose_steps\\\\|mud_spec\\\\|single_pass\\\\|two_stage\" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\\\\\\\\src\\\\\\\\mudtool\\\\\\\\api\\\\\\\\routes.py\")",
+      "Bash(grep -n \"detect_pure_prose_steps\" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\\\\\\\\src\\\\\\\\mudtool\\\\\\\\ai\\\\\\\\section7_normalizer.py\")",
+      "Bash(grep -n \"_apply_section7_normalization\\\\|_step_body_is_pure_prose\" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\\\\\\\\src\\\\\\\\mudtool\\\\\\\\ai\\\\\\\\mud_spec_generator.py\" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\\\\\\\\src\\\\\\\\mudtool\\\\\\\\ai\\\\\\\\section7_normalizer.py\")",
+      "Bash(grep -n \"def generate_spec\\\\|pipeline_mode\\\\|single_pass\\\\|two_stage\" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\\\\\\\\src\\\\\\\\mudtool\\\\\\\\ai\\\\\\\\mud_spec_generator.py\")",
+      "Bash(grep -A 10 \"few_shot = \" \"D:\\\\\\\\AI_Learnigns\\\\\\\\moduleunitdesign\\\\\\\\python-sidecar\\\\\\\\src\\\\\\\\mudtool\\\\\\\\ai\\\\\\\\mud_pipeline_stages.py\")",
+      "Bash(python -m py_compile cover_letter_crew.py app.py)"
     ]
   }
 }
